@@ -1,4 +1,4 @@
 Welcome to the LestGmod wiki!
 
 let's gmod us a dark rp server!!
- see TODO.txt for grand list of Todos
+ see [TODO.md](https://github.com/tareoflight/LetsGmod/blob/First_Steps/Help/TODO.md)for grand list of Todos
